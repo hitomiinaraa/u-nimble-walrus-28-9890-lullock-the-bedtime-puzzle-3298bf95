@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lullock — the bedtime puzzle</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<main class="stage" id="stage">
+  <header class="masthead">
+    <h1>Lullock</h1>
+    <p class="tagline">the bedtime puzzle that dims you to sleep</p>
+  </header>
+
+  <div class="board-wrap">
+    <canvas id="board" width="720" height="720" aria-label="A moonlit mandala of four slowly turning rings. Guide each ring's bright glyph to the top mark."></canvas>
+    <div class="breath-label" id="breathLabel" aria-live="polite"></div>
+  </div>
+
+  <p class="hint" id="hint">Choose a ring, then nudge it until its bright glyph rests at the top.</p>
+
+  <div class="controls">
+    <button type="button" id="muteButton">sound: on</button>
+    <button type="button" id="restartButton">begin again</button>
+  </div>
+
+  <p class="keys">arrow keys or A / D nudge &middot; up / down choose ring &middot; drag a ring to turn it &middot; M mutes</p>
+</main>
+<script type="module" src="./main.js"></script>
+</body>
+</html>
