@@ -1,3 +1,4 @@
+// Revision note: hand-in behavior stays exactly as built.
 // Lullock hand-in: copies the static game and its screenshots into the
 // output folder, then writes the dossier the judge reads. Node 22
 // standard library only; run with `node main.ts`. Outside the grader,
